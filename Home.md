@@ -4,6 +4,7 @@
 
 <img width="800px" src="https://i.imgur.com/yzlpLL3.png">
 
+***
 
 Lähdin liikkeelle suunnittelemalla pääsivun Photoshopissa (yläpuolinen kuva), jonka avulla muut sivut tulivatkin sitten helposti samankaltaisiksi. Halusin luoda jotain yksinkertaista mutta silti tarpeeksi näyttävää. Pidin tietenkin myös mobiilin mielessä, enkä halunnut menettää tunnelmaa sinne puolelle siirryttäessä. Valitsin punaisen pääväriksi koska se kuvaa mielestäni luonnettani ja luo tietynlaisen fiiliksen vierailijalle. Suunnittelussa ei kulunut kauhean pitkään.
 
