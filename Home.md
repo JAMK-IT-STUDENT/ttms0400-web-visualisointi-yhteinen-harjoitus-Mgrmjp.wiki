@@ -29,4 +29,4 @@ Sisältöä sivulla ei vielä paljoakaan ole, mutta kokonaisuus toimii siitä hu
 
 
 ## Itsearvio
-Olen tyytyväinen ensimmäiseen Bootstrap sivuuni, mutta mitään suurempia oivalluksia se ei sisällä. Tämä mielessä pitäen en voi arvioida työtä kovin haastavaksi. SASSsin sain kuitenkin myös toimimaan, joten mielestäni arvosana **3** kuvastaa osaamistani tässä vaiheessa melko hyvin.
+Olen tyytyväinen ensimmäiseen Bootstrap sivuuni, mutta mitään suurempia oivalluksia se ei sisällä. Tämä mielessä pitäen en voi arvioida työtä kovin haastavaksi. Sain toteutettua suurinpiirtein sellaisen sivun kuin olin suunnittellutkin. Tämä oli kiva nähdä. SASSsin sain kuitenkin myös toimimaan, joten mielestäni arvosana **3** kuvastaa osaamistani tässä vaiheessa melko hyvin.
