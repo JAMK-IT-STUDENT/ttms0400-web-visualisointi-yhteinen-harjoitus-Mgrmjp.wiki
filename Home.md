@@ -4,6 +4,7 @@
 
 <img width="800px" src="https://i.imgur.com/yzlpLL3.png">
 
+
 Lähdin liikkeelle suunnittelemalla pääsivun Photoshopissa (yläpuolinen kuva), jonka avulla muut sivut tulivatkin sitten helposti samankaltaisiksi. Halusin luoda jotain yksinkertaista mutta silti tarpeeksi näyttävää. Pidin tietenkin myös mobiilin mielessä, enkä halunnut menettää tunnelmaa sinne puolelle siirryttäessä. Valitsin punaisen pääväriksi koska se kuvaa mielestäni luonnettani ja luo tietynlaisen fiiliksen vierailijalle. 
 
 Logo on omankäden tuotos, joka on ollut olemassa jonkun aikaa. SVG muotoon en sitä kuitenkaan vielä taikonut.
@@ -11,11 +12,11 @@ Logo on omankäden tuotos, joka on ollut olemassa jonkun aikaa. SVG muotoon en s
 
 ## Toteutus
 
-Itse koodauspuolella eniten hankaluuksia toivat media queryt ja navigaation saaminen haluamani kaltaiseksi etenkin mobiilipuolella. Myös ”karuselli” systeemin optimointi omanlaiseksi tuotti jonkin verran harmaita hiuksia. Bootstrappia itsessään on helppo käyttää, vaikka välillä on vaikea päästä käsiksi jo ennalta määrättyihin tyyleihin. Olin jo aiemmin päättänyt, että haluan käyttää glyphiconeita. Ne eivät kuitenkaan ilmeisesti ole enää osa kokonaisuutta Bootstrap 4:ssä, joten en päivittänyt toteutusta siihen. Teen sen varmaan myöhemmin ja otan kuvakkeet käyttöön FontAwesomen kautta. 
+Itse koodauspuolella eniten hankaluuksia toivat media queryt ja navigaation saaminen haluamani kaltaiseksi etenkin mobiilipuolella. Myös ”karuselli” systeemin optimointi omanlaiseksi tuotti jonkin verran harmaita hiuksia. **Bootstrappia** itsessään on helppo käyttää, vaikka välillä on vaikea päästä käsiksi jo ennalta määrättyihin tyyleihin. Olin jo aiemmin päättänyt, että haluan käyttää glyphiconeita. Ne eivät kuitenkaan ilmeisesti ole enää osa kokonaisuutta Bootstrap 4:ssä, joten en päivittänyt toteutusta siihen. Teen sen varmaan myöhemmin ja otan kuvakkeet käyttöön FontAwesomen kautta. Sivun alalaitaan ilmestyvän nuolen toiminnallisuus, kun scrollataan sivun loppuun, on itse tehty JavaScriptilla.
 
-Olin jo aloittanut sivuja perus CSS menetelmin ennen kuin älysin tosissaan mitä SASS ja preprosessorit ovat. Huomasin nopeasti helppouden, vaikka en ihan kaikkiin ominaisuuksiin päässyt vielä käsiksi. CSS tiedosto itsessään oli onneksi melko saumaton muuttaa SASSiksi, mutta harjoitusta tuli riittämiin. SASSin valitsin LESSin yli, koska se kirjoitusmuoto vaikutti erittäin yksinkertaiselta ja SASS tulee varmasti olemaan myös tulevaisuudessa erittäin tärkeä ja käytetty työkalu.
+Olin jo aloittanut sivuja perus CSS menetelmin ennen kuin älysin tosissaan mitä **SASS** ja preprosessorit ovat. Huomasin nopeasti helppouden, vaikka en ihan kaikkiin ominaisuuksiin päässyt vielä käsiksi. CSS tiedosto itsessään oli onneksi melko saumaton muuttaa SASSiksi, mutta harjoitusta tuli riittämiin. SASSin valitsin LESSin yli, koska se kirjoitusmuoto vaikutti erittäin yksinkertaiselta ja SASS tulee varmasti olemaan myös tulevaisuudessa erittäin tärkeä ja käytetty työkalu.
 
-Sisältöä sivulla ei vielä paljoakaan ole, mutta kokonaisuus toimii siitä huolimatta tarpeeksi. Olen melko itsekriittinen, joten on ollut vaikea valita kaikesta mitä olen työstänyt. Oman domainin halusin, jotta opin myös sen puolen ja saan aloitettua itseni brandaamista. SSL suojauksen sain kaverin ohjeilla melko mutkattomasti, kuitenkaan ei ehkä niin helposti kuin piti. Virtuaalikoneen kanssa työskentely on aina mielenkiintoinen elämys.
+Sisältöä sivulla ei vielä paljoakaan ole, mutta kokonaisuus toimii siitä huolimatta tarpeeksi. Olen melko itsekriittinen, joten on ollut vaikea valita kaikesta mitä olen työstänyt. Kaikki sivulla oleva materiaali on itse tehtyä tai manipuloitu käyttämällä erilaisia osia. Esports joukkueiden logoja en tietenkään omista tai ole tehny. Oman domainin halusin, jotta opin myös sen puolen ja saan aloitettua itseni brandaamista. **SSL** suojauksen sain kaverin ohjeilla melko mutkattomasti, kuitenkaan ei ehkä niin helposti kuin piti. Virtuaalikoneen kanssa työskentely on aina mielenkiintoinen elämys.
 
 
 ## Itsearvio
