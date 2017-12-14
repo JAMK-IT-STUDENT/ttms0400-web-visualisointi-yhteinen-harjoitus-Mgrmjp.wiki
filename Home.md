@@ -17,7 +17,7 @@ Logo on omankäden tuotos, joka on ollut olemassa jonkun aikaa. SVG muotoon en s
 
 <img src="https://i.imgur.com/M2aDqdk.png">
 
-Valitsin Bootstrapin koska halusin oppia sitä ja siitä on olemassa kiva dokumentaatio. Sillä on myös näppärä saada paljon aikaan, kunhan alkukankeudesta pääsee eteenpäin.
+Valitsin Bootstrapin koska halusin oppia sitä ja siitä on olemassa kiva dokumentaatio. Sillä on myös näppärä saada paljon aikaan, kunhan alkukankeudesta pääsee eteenpäin. Google Fontseja käytin koska niitä on helppo ottaa käyttöön ja vaihdella nopeasti, eivätkä ne hidasta sivua liikaa. Plussaa myös se ettei tarvitse miettiä oikeuksien kanssa liikaa.
 
 Itse koodauspuolella eniten hankaluuksia toivat media queryt ja navigaation saaminen haluamani kaltaiseksi etenkin mobiilipuolella. Myös ”karuselli” systeemin optimointi omanlaiseksi tuotti jonkin verran harmaita hiuksia. **Bootstrappia** itsessään on helppo käyttää, vaikka välillä on vaikea päästä käsiksi jo ennalta määrättyihin tyyleihin. Olin jo aiemmin päättänyt, että haluan käyttää glyphiconeita. Ne eivät kuitenkaan ilmeisesti ole enää osa kokonaisuutta Bootstrap 4:ssä, joten en päivittänyt toteutusta siihen. Teen sen varmaan myöhemmin ja otan kuvakkeet käyttöön FontAwesomen kautta. Sivun alalaitaan ilmestyvän nuolen toiminnallisuus, kun scrollataan sivun loppuun, on itse tehty JavaScriptilla (jQuery kirjasto).
 
